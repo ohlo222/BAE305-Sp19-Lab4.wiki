@@ -21,6 +21,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 3. This is step 3.
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
 # Test Equipment
 - Function generator
 - Oscilloscope
