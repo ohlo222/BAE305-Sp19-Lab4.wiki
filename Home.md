@@ -56,7 +56,6 @@ High Gain-
 ![lab 4- high gain](https://user-images.githubusercontent.com/46691734/52987156-0dd43e80-33c8-11e9-8300-06fa20944891.png)
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
 
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
