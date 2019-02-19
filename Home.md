@@ -15,8 +15,17 @@ The goal of this lab was to learn the basic functions and limitations of various
 
 # Assembly Procedures
 1. Construct the unity gain circuit
+
+![lab 4- unity gain pic](https://user-images.githubusercontent.com/46691734/52987550-8687ca80-33c9-11e9-9d2d-5cbb53d9578f.png)
+
 2. Construct the moderate gain circuit
+
+![lab 4- moderate gain pic](https://user-images.githubusercontent.com/46691734/52987561-943d5000-33c9-11e9-837f-556e98d2a52c.png)
+
 3. Construct the high gain circuit
+
+![lab 4- high gain pic](https://user-images.githubusercontent.com/46691734/52987574-a3bc9900-33c9-11e9-869c-0857a5ef0903.png)
+
 4. Construct a voltage follower
 5. Construct an integrating op amp using a .1 μF capacitor and 4.7kΩ resistor
 
