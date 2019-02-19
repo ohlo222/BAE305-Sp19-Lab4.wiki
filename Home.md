@@ -13,7 +13,6 @@ The goal of this lab was to learn the basic functions and limitations of various
 - Circuit wires
 - .1 μF capacitor
 
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
@@ -23,7 +22,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Function generator
+* Oscilloscope
+
 # Test Procedures
 How did you test the system to get your results
 # Test Results
