@@ -14,7 +14,11 @@ The goal of this lab was to learn the basic functions and limitations of various
 - .1 μF capacitor
 
 # Assembly Procedures
-1. Assemble the unity gain circuit shown below:
+1. Construct the unity gain circuit shown below:
+2. Construct the moderate gain circuit shown below:
+3. Construct the high gain circuit shown below:
+4. Construct a voltage follower
+5. Construct an integrating op amp using a .1 μF capacitor and 4.7kΩ resistor
 
 
 # Test Equipment
