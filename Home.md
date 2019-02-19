@@ -29,17 +29,19 @@ The goal of this lab was to learn the basic functions and limitations of various
 
 # Test Procedures
 1. Adjust the potentiometer to change the input voltage.
-2. Collect the Vo and Vi at 
+2. Collect the Vo and Vi for 8 points where each one is in between 0V and the saturation point.
+3. 
 
 # Test Results
-PICTURE OF THE UNITY GAIN OP AMP CHART
-https://github.com/ohlo222/BAE305-Sp19-Lab4/issues/1
 
-PICTURE OF THE MODERATE GAIN OP AMP CHART
--/Users/chrissywitt/Desktop/Pic2.png
+Unity Gain-
+![lab 4- unity gain](https://user-images.githubusercontent.com/46691734/52987124-eed5ac80-33c7-11e9-8fb3-c7a2fe1271d8.png)
 
-PICTURE OF THE HIGH GAIN OP AMP CHART
--/Users/chrissywitt/Desktop/Pic3.png
+Moderate Gain-
+![lab 4- moderate gain](https://user-images.githubusercontent.com/46691734/52987142-02811300-33c8-11e9-8fa9-786c7c8974d8.png)
+
+High Gain- 
+![lab 4- high gain](https://user-images.githubusercontent.com/46691734/52987156-0dd43e80-33c8-11e9-8300-06fa20944891.png)
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
