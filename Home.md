@@ -33,7 +33,7 @@ The goal of this lab was to learn the basic functions and limitations of various
 
 # Test Results
 PICTURE OF THE UNITY GAIN OP AMP CHART
-- /Users/chrissywitt/Desktop/Pic1.png
+/Users/chrissywitt/Desktop/Pic1.png
 
 PICTURE OF THE MODERATE GAIN OP AMP CHART
 -/Users/chrissywitt/Desktop/Pic2.png
