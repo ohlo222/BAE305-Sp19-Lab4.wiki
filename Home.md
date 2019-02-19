@@ -28,7 +28,8 @@ The goal of this lab was to learn the basic functions and limitations of various
 - DC Power Supply
 
 # Test Procedures
-1. Adjust the potentiometer to change the input voltage 
+1. Adjust the potentiometer to change the input voltage.
+2. Collect the Vo and Vi at 
 
 # Test Results
 PICTURE OF THE UNITY GAIN OP AMP CHART
