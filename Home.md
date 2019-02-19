@@ -46,7 +46,7 @@ The goal of this lab was to learn the basic functions and limitations of various
 
 # Test Results
 
-Unity Gain- 
+Unity Gain-
 ![lab 4- unity gain](https://user-images.githubusercontent.com/46691734/52987124-eed5ac80-33c7-11e9-8fb3-c7a2fe1271d8.png)
 
 Moderate Gain-
@@ -57,10 +57,10 @@ High Gain-
 
 # Discussion
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
-- In building the unity op amp, there were difficulties so the results are not fully accurate but the expected behavior of this inverting op amp is to 
-
+-For the unity gain amplifier, the Vout was opposite of the Vin. For the moderate gain, the Vout was approximately 30-40 times larger than the Vin. For the high gain circuit, we experienced an even higher gain than experienced in the moderate gain. All of these were values that we were expected to obtain.
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
-
+-We saw a continuous increase in the limit of the maximum gain as we progressed from the Unity gain to the Moderate gain and finally to the High gain.
 3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
-
+-Yes. We experimented by increasing the frequency to 20,000 Hz until the Vout could no longer keep up, therefore decreasing instead. 
 4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
+-Throughout our lab we experienced a great deal of issues being able to calculate the operations expected. However, after several attempts and help from our TA I believe we were able to complete most of the tasks as directed and get expected outputs.
