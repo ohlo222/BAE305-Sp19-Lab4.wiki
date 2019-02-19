@@ -28,9 +28,12 @@ The goal of this lab was to learn the basic functions and limitations of various
 - DC Power Supply
 
 # Test Procedures
-1. Adjust the potentiometer to change the input voltage.
+1. After building the unity gain inverting op amp, adjust the potentiometer to change the input voltage.
 2. Collect the Vo and Vi for 8 points where each one is in between 0V and the saturation point.
-3. 
+3. Repeat steps 1 and 2 for both the moderate and high gain inverting op amps.
+4. After constructing the voltage follower, connect the funtion generator to the input and determine the frequency limits for the 741 op amp.
+5. Once the integrating op amp is built, observe the input and output waves for the sine, square and triangle waves.
+6. Preform step 5 again with a differentiating op amp.
 
 # Test Results
 
