@@ -46,7 +46,7 @@ The goal of this lab was to learn the basic functions and limitations of various
 
 # Test Results
 
-Unity Gain-
+Unity Gain- 
 ![lab 4- unity gain](https://user-images.githubusercontent.com/46691734/52987124-eed5ac80-33c7-11e9-8fb3-c7a2fe1271d8.png)
 
 Moderate Gain-
@@ -57,6 +57,7 @@ High Gain-
 
 # Discussion
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+- In building the unity op amp, there were difficulties so the results are not fully accurate but the expected behavior of this inverting op amp is to 
 
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
 
