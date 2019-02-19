@@ -4,9 +4,15 @@
 # Summary
 The goal of this lab was to learn the basic functions and limitations of various op amps. The work preformed in this lab included building circuits with different passive element arrangements to create an unity gain inverting op amp, moderate gain inverting op amp, high gain inverting op amp, voltage follower integrating op amp and differentiating op amp. Overall, though there were a few problems with getting the equipment to work, the gain op amps produced data that is consistent with their expected value outcomes. 
 
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
+- Breadboard
+- Potentiometer
+- 8 pin DIP op amp
+- Voltage divider
+- Resistors: 68kΩ (2), 10kΩ, 150kΩ, 8.2kΩ, 4.7kΩ, 330kΩ, 270kΩ, 1kΩ (2) and 1.5MΩ
+- Circuit wires
+- .1 μF capacitor
+
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
