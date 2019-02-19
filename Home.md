@@ -2,7 +2,7 @@
 
 # By: Olivia Lohre and Chrissy Witt
 # Summary
-The goal of this lab was to learn the basic functions and limitations of various op amps. The work preformed in this lab included building circuits with different passive element arrangements to create an unity gain inverting op amp, moderate gain inverting op amp, high gain inverting op amp, voltage follower integrating op amp and differentiating op amp. Overall, the 
+The goal of this lab was to learn the basic functions and limitations of various op amps. The work preformed in this lab included building circuits with different passive element arrangements to create an unity gain inverting op amp, moderate gain inverting op amp, high gain inverting op amp, voltage follower integrating op amp and differentiating op amp. Overall, though there were a few problems with getting the equipment to work, the gain op amps produced data that is consistent with their expected value outcomes. 
 
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
