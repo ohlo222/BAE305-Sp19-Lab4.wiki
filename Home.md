@@ -31,6 +31,13 @@ I am now including an image as an example:
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+PICTURE OF THE UNITY GAIN OP AMP CHART
+- 
+PICTURE OF THE MODERATE GAIN OP AMP CHART
+
+PICTURE OF THE HIGH GAIN OP AMP CHART
+
+
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
